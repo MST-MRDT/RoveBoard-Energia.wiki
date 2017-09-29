@@ -1,1 +1,0 @@
-Tm4c1294ncpdt: [I put so much work into this glorious masterpiece](http://imgur.com/a/XYSYQ)
